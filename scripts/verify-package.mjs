@@ -11,7 +11,7 @@ const exists = async path => { try { await access(resolve(root, path)); return t
 
 if (manifest.name !== 'dsh-tool-repair') fail('unexpected package name')
 if (manifest.type !== 'module') fail('package must be ESM')
-if (manifest.version !== '0.1.0') fail('initial release must be 0.1.0')
+if (typeof manifest.version !== 'string' || !/^\d+\.\d+\.\d+$/u.test(manifest.version)) fail('package version must be stable semver')
 if (manifest.dsh?.bundle?.patch !== './cordis.patch.yml') fail('missing DSH bundle patch declaration')
 if (manifest.publishConfig?.access !== 'public') fail('npm publication must be public')
 if (manifest.dependencies?.jsonrepair !== '^3.15.0') fail('jsonrepair runtime dependency is not pinned to the reviewed range')
