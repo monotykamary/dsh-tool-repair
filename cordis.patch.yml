@@ -1,0 +1,11 @@
+- insert:
+    - id: dsh-tool-repair
+      name: dsh-tool-repair
+      config:
+        grammarLeakModels:
+          - glm
+        repairJsonSyntax: true
+        dropOptionalNulls: true
+        parseStringifiedCollections: true
+        aliases: {}
+        debug: false

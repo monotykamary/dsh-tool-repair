@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">dsh-tool-repair</title>
+  <desc id="desc">A malformed tool call passes through schema-guided repair into a validated DeepSeek Harness tool call.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071126"/>
+      <stop offset="1" stop-color="#111d45"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="0.52" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#line)" stroke-width="4" filter="url(#glow)">
+    <path d="M165 210H420" stroke-dasharray="12 10"/>
+    <path d="M500 210H735"/>
+    <path d="M815 210H1050"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">
+    <rect x="70" y="125" width="270" height="170" rx="20" fill="#35180f" stroke="#f59e0b" stroke-width="2"/>
+    <text x="205" y="180" fill="#fbbf24" font-size="22">&lt;arg_key&gt;code</text>
+    <text x="205" y="220" fill="#fca5a5" font-size="18">missing / malformed</text>
+    <text x="205" y="258" fill="#f8fafc" font-size="18">provider output</text>
+    <rect x="420" y="110" width="160" height="200" rx="80" fill="#24144f" stroke="#a78bfa" stroke-width="3"/>
+    <text x="500" y="195" fill="#ddd6fe" font-size="42">⟲</text>
+    <text x="500" y="235" fill="#c4b5fd" font-size="17">repair</text>
+    <rect x="735" y="125" width="395" height="170" rx="20" fill="#0b2d24" stroke="#22c55e" stroke-width="2"/>
+    <text x="932" y="180" fill="#86efac" font-size="22">validate → repair → validate</text>
+    <text x="932" y="220" fill="#f8fafc" font-size="18">exact request schema</text>
+    <text x="932" y="258" fill="#bbf7d0" font-size="18">or fail closed before execution</text>
+  </g>
+</svg>
